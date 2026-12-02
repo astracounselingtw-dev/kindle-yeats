@@ -1,50 +1,62 @@
 {
-  "rain": [
-    {
-      "zh": "我將起身離去，前往茵尼斯弗里，\n在那裡用泥土和枝條蓋一間小屋；\n那裡的寧靜緩緩滴落，\n從晨曦的面紗滴落到蟋蟀歌唱的地方。",
-      "en": "I will arise and go now, and go to Innisfree,\nAnd a small cabin build there, of clay and wattles made;\nAnd I shall have some peace there, for peace comes dropping slow,\nDropping from the veils of the morning to where the cricket sings.",
-      "title": "The Lake Isle of Innisfree"
-    },
-    {
-      "zh": "在雨聲與風的嘆息之間，\n水波輕拍著湖岸，發出低沉的迴響；\n當我站在馬路上，或走在灰暗的人行道，\n我總在心靈深處聽見那湖水拍岸的聲音。",
-      "en": "I hear lake water lapping with low sounds by the shore;\nWhile I stand on the roadway, or on the pavements grey,\nI hear it in the deep heart’s core.",
-      "title": "The Lake Isle of Innisfree"
-    }
-  ],
   "clear": [
     {
-      "zh": "我走進榛樹林裡，\n因為心頭有一團火焰在燃燒；\n我看見一隻白蛾振翅飛起，\n星辰正一顆顆在微光中閃耀。",
-      "en": "I went out to the hazel wood,\nBecause a fire was in my head,\nAnd cut and peeled a hazel wand,\nAnd hooked a berry to a thread.",
-      "title": "The Song of Wandering Aengus"
+      "en": "The wind blows out of the gates of the day,\nThe wind blows over the lonely of heart,\nAnd the lonely of heart is withered away.",
+      "zh": "風自白晝之門吹出，\n風吹過孤寂的心靈，\n而孤寂之心隨之凋零。\n—— W. B. Yeats"
     },
     {
-      "zh": "他伸手輕觸她潔白的長髮，\n在微光閃爍的晨曦空氣中，\n他們並肩走過露水沾濕的草地，\n直到陽光灑滿整座山谷。",
-      "en": "And walk among long dappled grass,\nAnd pluck till time and times are done,\nThe silver apples of the moon,\nThe golden apples of the sun.",
-      "title": "The Song of Wandering Aengus"
+      "en": "涼しさや\n鐘をはなるる\nかねの声\n—— 与謝蕪村",
+      "zh": "涼風何其清，\n一聲古寺鐘，\n悠然隨風來。\n—— 與謝蕪村"
+    },
+    {
+      "en": "花の陰\n赤の他人は\nなかりけり\n—— 小林一茶",
+      "zh": "櫻花樹影下，\n春風吹拂處，\n世間無陌路。\n—— 小林一茶"
+    }
+  ],
+  "rain": [
+    {
+      "en": "I hear lake water lapping with low sounds by the shore;\nWhile I stand on the roadway, or on the pavements grey,\nI hear it in the deep heart's core.",
+      "zh": "我聽見湖水輕拍岸邊的低語；\n當我佇立於道路或灰色人行道上，\n我在心靈最深處聽見它。\n—— W. B. Yeats"
+    },
+    {
+      "en": "春雨や\nものがたりゆく\n蓑と傘\n—— 与謝蕪村",
+      "zh": "春雨靜靜落，\n蓑衣與紙傘，\n並肩低聲語。\n—— 與謝蕪村"
+    },
+    {
+      "en": "芭蕉野分して\n盥に雨を\n聞く夜かな\n—— 松尾芭蕉",
+      "zh": "秋風吹芭蕉，\n木盆承夜雨，\n靜聽雨滴聲。\n—— 松尾芭蕉"
     }
   ],
   "cloudy": [
     {
-      "zh": "當你老了，頭白了，睡意昏沉，\n爐火旁打盹，請取下這部詩歌，\n慢慢讀，夢見你昔日雙眼柔和的目光，\n以及那目光裡深沉的陰影。",
-      "en": "When you are old and grey and full of sleep,\nAnd nodding by the fire, take down this book,\nAnd slowly read, and dream of the soft look\nYour eyes had once, and of their shadows deep.",
-      "title": "When You Are Old"
+      "en": "Tread softly because you tread on my dreams.",
+      "zh": "請輕輕踩踏，因為你踩著的是我的夢。\n—— W. B. Yeats"
     },
     {
-      "zh": "雲霧低垂在山巒與草坡之間，\n風吹過蘆葦叢，帶來遠方的涼意；\n世事如流水般靜靜流淌，\n唯有內心深處的安穩長存。",
-      "en": "The wind blows out of the gates of the day,\nThe wind blows over the lonely of heart,\nAnd the lonely of heart is withered away,\nWhile the faeries dance in a place apart.",
-      "title": "The Land of Heart's Desire"
+      "en": "古池や\n蛙飛びこむ\n水の音\n—— 松尾芭蕉",
+      "zh": "古池寂無聲，\n青蛙躍入水，\n噗通一聲響。\n—— 松尾芭蕉"
+    },
+    {
+      "en": "静かさや\n岩にしみ入る\n蝉の声\n—— 松尾芭蕉",
+      "zh": "萬籟俱寂時，\n蟬鳴滲入岩，\n天地更幽靜。\n—— 松尾芭蕉"
     }
   ],
   "night": [
     {
-      "zh": "假使我有天國的錦緞，\n織滿金色與銀色的微光，\n但我是貧窮的，我只有我的夢；\n我把我的夢鋪在你的腳下；\n輕輕地踩啊，因為你踩著我的夢。",
-      "en": "Had I the heavens’ embroidered cloths,\nEnwrought with golden and silver light,\nBut I, being poor, have only my dreams;\nI have spread my dreams under your feet;\nTread softly because you tread on my dreams.",
-      "title": "He Wishes for the Cloths of Heaven"
+      "en": "Though I am old with wandering\nThrough hollow lands and hilly lands,\nI will find out where she has gone,\nAnd kiss her lips and take her hands;\nAnd pluck till time and times are done,\nThe silver apples of the moon,\nThe golden apples of the sun.",
+      "zh": "即便我因漂泊而年老，\n走過山谷與丘陵，\n我仍要尋得她的去處，\n採摘月亮的銀蘋果，\n與太陽的金蘋果，\n直到時間的盡頭。\n—— W. B. Yeats"
     },
     {
-      "zh": "夜色溫柔地覆蓋了大地，\n星光在深藍的穹蒼下靜靜閃爍；\n放下白日所有的喧囂與重擔，\n讓心靈在微光中安歇。",
-      "en": "The night is full of lake water,\nAnd the stars are quiet in the sky;\nRest now from the heavy world,\nAnd let the gentle dark pass by.",
-      "title": "After W.B. Yeats"
+      "en": "月ぞしるべ\nこなたへ入らせ\n旅の宿\n—— 松尾芭蕉",
+      "zh": "明月作嚮導，\n請往這邊來，\n投宿旅人居。\n—— 松尾芭蕉"
+    },
+    {
+      "en": "露の世は\n露の世ながら\nさりながら\n—— 小林一茶",
+      "zh": "露水之世啊，\n雖是露水之世，\n卻也如此這般。\n—— 小林一茶"
+    },
+    {
+      "en": "涼しさや\n星の数ほど\n見ゆる空\n—— 正岡子規",
+      "zh": "夜氣何清涼，\n仰望無垠空，\n繁星數不盡。\n—— 正岡子規"
     }
   ]
 }
