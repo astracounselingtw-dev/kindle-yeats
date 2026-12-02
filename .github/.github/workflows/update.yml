@@ -1,0 +1,32 @@
+name: Update Kindle Display
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install dependencies and CJK fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk fonts-dejavu
+          pip install pillow
+
+      - name: Generate Kindle image
+        run: python generate.py
+
+      - name: Commit and push display.png
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add display.png
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update weather poem" && git push)
