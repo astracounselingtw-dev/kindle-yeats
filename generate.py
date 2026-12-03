@@ -199,9 +199,8 @@ def main():
         "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
         "/usr/share/fonts/truetype/noto/NotoSansCJK-Regular.ttc",
     ]
-    serif_fonts = [
-        "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
-    ] + cjk_fonts
+    
+    serif_fonts = cjk_fonts
 
     font_header = load_font(cjk_fonts, 30)
     font_sub = load_font(cjk_fonts, 25)
